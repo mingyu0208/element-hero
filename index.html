@@ -117,7 +117,7 @@
     productName: "원소 히어로",
     productVersion: "1.0",
     // 화면이 너무 촘촘한 폰에서 느려지지 않게 한다
-    devicePixelRatio: Math.min(window.devicePixelRatio || 1, matchMedia("(pointer: coarse)").matches ? 1.5 : 1.25)
+    devicePixelRatio: Math.min(window.devicePixelRatio || 1, matchMedia("(pointer: coarse)").matches ? 1.4 : 1.25)
   }, p => byId("bar").style.width = 100 * p + "%")
     .then(unity => { window.unity = unity; sendInsets(); byId("loading").remove(); })
     .catch(e => byId("message").textContent = "게임을 불러오지 못했어요. 새로고침해 주세요. (" + e + ")");
